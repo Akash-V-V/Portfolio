@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Akash</a>
+        <div class="menu-icon" id="menuIcon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav id="mainNav">
+            <a href="#" data-section="home" class="active">Home</a>
+            <a href="#" data-section="skills">Skills</a>
+            <a href="#" data-section="education">Education</a>
+            <a href="#" data-section="contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="main.jpeg" alt="">
+        </div>
+        <div class="home-content">
+            <h1>Hi, It's <span>Akash</span></h1>
+            <h3 class="typing-text">I'm a <span></span></h3>
+            <p>AI and Machine Learning enthusiast with a strong foundation in Python and data-driven problem solving. Skilled in building end-to-end ML solutions, from data preprocessing and model development to deployment. Comfortable working with tools such as TensorFlow, PyTorch, Scikit-Learn, and Docker. Passionate about designing efficient, scalable systems and continuously improving technical depth through hands-on projects. And if you find me interesting you know what to do</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/akash-v-v-95978626a"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/Akash-V-V"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/_._skyler_._"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="mailto:akashvv06@gmail.com" class="btn">Hire me</a>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills" style="display:none;">
+        <div class="skills-header">
+            <h2>My <span>Skills</span></h2>
+            <p class="skills-sub">Technologies & tools I work with</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card" style="--delay:0s">
+                <div class="skill-card-icon"><i class="fa-solid fa-code"></i></div>
+                <h3 class="skill-cat">Languages</h3>
+                <div class="skill-tags">
+                    <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C</span>
+                    <span class="tag">C++</span><span class="tag">R</span><span class="tag">Dart</span>
+                </div>
+            </div>
+            <div class="skill-card" style="--delay:0.1s">
+                <div class="skill-card-icon"><i class="fa-solid fa-globe"></i></div>
+                <h3 class="skill-cat">Web Technologies</h3>
+                <div class="skill-tags">
+                    <span class="tag">HTML</span><span class="tag">CSS</span>
+                </div>
+            </div>
+            <div class="skill-card" style="--delay:0.2s">
+                <div class="skill-card-icon"><i class="fa-solid fa-database"></i></div>
+                <h3 class="skill-cat">Database Management</h3>
+                <div class="skill-tags">
+                    <span class="tag">MySQL</span><span class="tag">SQLite</span>
+                </div>
+            </div>
+            <div class="skill-card" style="--delay:0.3s">
+                <div class="skill-card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <h3 class="skill-cat">Frameworks & App Dev</h3>
+                <div class="skill-tags">
+                    <span class="tag">Flask</span><span class="tag">Flutter</span>
+                </div>
+            </div>
+            <div class="skill-card" style="--delay:0.4s">
+                <div class="skill-card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3 class="skill-cat">Developer Tools</h3>
+                <div class="skill-tags">
+                    <span class="tag">Git</span><span class="tag">Docker</span><span class="tag">VS Code</span>
+                    <span class="tag">PyCharm</span><span class="tag">Spyder</span>
+                </div>
+            </div>
+            <div class="skill-card" style="--delay:0.5s">
+                <div class="skill-card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <h3 class="skill-cat">Data Science & ML</h3>
+                <div class="skill-tags">
+                    <span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">Scikit-Learn</span>
+                    <span class="tag">Matplotlib</span><span class="tag">Streamlit</span>
+                </div>
+            </div>
+            <div class="skill-card" style="--delay:0.6s">
+                <div class="skill-card-icon"><i class="fa-solid fa-brain"></i></div>
+                <h3 class="skill-cat">Deep Learning</h3>
+                <div class="skill-tags">
+                    <span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">PyTorch</span>
+                    <span class="tag">OpenCV</span><span class="tag">CNNs</span><span class="tag">LSTMs</span>
+                </div>
+            </div>
+            <div class="skill-card" style="--delay:0.7s">
+                <div class="skill-card-icon"><i class="fa-solid fa-robot"></i></div>
+                <h3 class="skill-cat">AI / LLM Stack</h3>
+                <div class="skill-tags">
+                    <span class="tag">Prompt Engineering</span><span class="tag">Tool/Function Calling</span>
+                    <span class="tag">Vector Databases</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="education" id="education" style="display:none;">
+        <div class="edu-header">
+            <h2>My <span>Education</span></h2>
+            <p class="edu-sub">Academic background & qualifications</p>
+        </div>
+
+        <div class="edu-timeline">
+
+            <!-- B.Tech -->
+            <div class="edu-card" style="--delay:0s">
+                <div class="edu-card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="edu-card-body">
+                    <div class="edu-card-top">
+                        <h3 class="edu-degree">B.Tech in Artificial Intelligence and Data Science</h3>
+                        <span class="edu-date"><i class="fa-regular fa-calendar"></i> Nov 2021 – Apr 2025</span>
+                    </div>
+                    <p class="edu-institution"><i class="fa-solid fa-building-columns"></i> Vimal Jyothi Engineering College</p>
+                    <p class="edu-location"><i class="fa-solid fa-location-dot"></i> Chemperi, Kerala</p>
+                </div>
+            </div>
+
+            <!-- Senior Secondary -->
+            <div class="edu-card" style="--delay:0.15s">
+                <div class="edu-card-icon"><i class="fa-solid fa-school"></i></div>
+                <div class="edu-card-body">
+                    <div class="edu-card-top">
+                        <h3 class="edu-degree">Senior Secondary Graduate</h3>
+                        <span class="edu-date"><i class="fa-regular fa-calendar"></i> 2019 – 2021</span>
+                    </div>
+                    <p class="edu-institution"><i class="fa-solid fa-building-columns"></i> St. Michael's A.I.H.S.S</p>
+                    <p class="edu-location"><i class="fa-solid fa-location-dot"></i> Kannur, Kerala</p>
+                    <div class="edu-meta">
+                        <span class="edu-badge">Examination Board: State</span>
+                        <span class="edu-badge highlight">Marks: 87.9%</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- PROJECTS -->
+        <div class="edu-header" style="margin-top: 7rem;">
+            <h2>My <span>Projects</span></h2>
+            <p class="edu-sub">Things I've built</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card" style="--delay:0.1s">
+                <div class="project-card-header">
+                    <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <span class="project-date">Jan 2024 – Apr 2024</span>
+                </div>
+                <h3 class="project-title">StocPAD</h3>
+                <div class="project-tags">
+                    <span class="tag">Python</span><span class="tag">Scikit-Learn</span><span class="tag">Git</span><span class="tag">Docker</span>
+                </div>
+                <ul class="project-points">
+                    <li>Developed a dashboard using ML algorithms to predict stock prices and trends based on historical data and real-time market inputs.</li>
+                    <li>Designed interactive charts with technical indicators, trend lines, and insightful stock performance analysis.</li>
+                    <li>Integrated sentiment analysis of the latest news data into the dashboard.</li>
+                </ul>
+            </div>
+
+            <div class="project-card" style="--delay:0.2s">
+                <div class="project-card-header">
+                    <div class="project-icon"><i class="fa-solid fa-film"></i></div>
+                    <span class="project-date">Jun 2024 – Mar 2025</span>
+                </div>
+                <h3 class="project-title">MovieMap</h3>
+                <div class="project-tags">
+                    <span class="tag">Python</span><span class="tag">C</span><span class="tag">Git</span>
+                </div>
+                <ul class="project-points">
+                    <li>AI-powered application that identifies movies based on short clips — similar to how Shazam recognizes music.</li>
+                    <li>Built a user-friendly interface for mobile and desktop platforms for seamless movie identification and info retrieval.</li>
+                </ul>
+            </div>
+
+            <div class="project-card" style="--delay:0.3s">
+                <div class="project-card-header">
+                    <div class="project-icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <span class="project-date">Dec 2025 – Jan 2026</span>
+                </div>
+                <h3 class="project-title">Resume Screening System</h3>
+                <div class="project-tags">
+                    <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Deep Learning</span><span class="tag">Streamlit</span><span class="tag">RapidAPI</span>
+                </div>
+                <ul class="project-points">
+                    <li>AI-based resume screening app that predicts job roles and extracts hard/soft skills using NLP and deep learning.</li>
+                    <li>Built an interactive Streamlit interface for PDF upload, skill visualization, job predictions, and job recommendations via RapidAPI.</li>
+                    <li>Implemented batch processing to analyze multiple resumes simultaneously with CSV export support.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+     <!-- CONTACT SECTION -->
+    <section class="contact" id="contact" style="display:none;">
+        <div class="contact-header">
+            <h2>Get In <span>Touch</span></h2>
+            <p class="contact-sub">Let's connect and build something great</p>
+        </div>
+
+        <div class="contact-wrapper">
+
+            <div class="contact-cards">
+
+                <div class="contact-card" style="--delay:0s">
+                    <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-card-body">
+                        <h3 class="contact-card-title">Phone</h3>
+                        <a href="tel:+918129241077" class="contact-link">+91 8129-241-077</a>
+                        <a href="tel:+971562482456" class="contact-link">+971 56 248 2456</a>
+                    </div>
+                </div>
+
+                <div class="contact-card" style="--delay:0.1s">
+                    <div class="contact-card-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="contact-card-body">
+                        <h3 class="contact-card-title">WhatsApp</h3>
+                        <a href="https://wa.me/qr/YTGMFZGQYVN2N1" target="_blank" class="contact-link">+91 8129-241-077</a>
+                    </div>
+                </div>
+
+                <div class="contact-card" style="--delay:0.2s">
+                    <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="contact-card-body">
+                        <h3 class="contact-card-title">Email</h3>
+                        <a href="mailto:akashvv06@gmail.com" class="contact-link"><span class="__cf_email__" data-cfemail="e6878d87958e9090d6d0a6818b878f8ac885898b">akashvv06@gmail.com</span></a>
+                    </div>
+                </div>
+
+                <div class="contact-card" style="--delay:0.3s">
+                    <div class="contact-card-icon"><i class="fa-brands fa-linkedin"></i></div>
+                    <div class="contact-card-body">
+                        <h3 class="contact-card-title">LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/akash-v-v-95978626a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="contact-link">linkedin.com/in/Akash-v-v</a>
+                    </div>
+                </div>
+
+                <div class="contact-card" style="--delay:0.4s">
+                    <div class="contact-card-icon"><i class="fa-brands fa-github"></i></div>
+                    <div class="contact-card-body">
+                        <h3 class="contact-card-title">GitHub</h3>
+                        <a href="https://github.com/Akash-V-V" target="_blank" class="contact-link">github.com/Akash-V-V</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="contact-form-wrap" style="--delay:0.2s">
+                <h3 class="form-title">Send a Message</h3>
+                <div class="contact-form">
+                    <div class="form-group">
+                        <label class="form-label" for="contactName">Your Name</label>
+                        <input type="text" id="contactName" class="form-input" placeholder="John Doe" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="contactEmail">Your Email</label>
+                        <input type="email" id="contactEmail" class="form-input" placeholder="john@example.com" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="contactMessage">Message</label>
+                        <textarea id="contactMessage" class="form-input form-textarea" placeholder="What's on your mind?"></textarea>
+                    </div>
+                    <div id="formError" style="color:#e74c3c;font-size:0.9rem;margin-bottom:0.5rem;display:none;"></div>
+                    <button type="button" class="btn contact-btn" onclick="sendContactForm()">
+                        <i class="fa-solid fa-paper-plane"></i>&nbsp; Send Message
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <script>
+        const allSections = {
+            home: document.getElementById('home'),
+            skills: document.getElementById('skills'),
+            education: document.getElementById('education'),
+            contact: document.getElementById('contact'),
+        };
+
+        // Include logo also if you added data-section="home" to it
+        const navLinks = document.querySelectorAll('a[data-section]');
+        const skillCards = document.querySelectorAll('.skill-card');
+        const eduCards = document.querySelectorAll('.edu-card, .project-card');
+        const contactCards = document.querySelectorAll('.contact-card, .contact-form-wrap');
+
+        // Floating particles for skills
+        for (let i = 0; i < 18; i++) {
+            const dot = document.createElement('div');
+            dot.classList.add('particle');
+            dot.style.left = Math.random() * 100 + '%';
+            dot.style.top = Math.random() * 100 + '%';
+            dot.style.animationDelay = Math.random() * 6 + 's';
+            dot.style.animationDuration = (4 + Math.random() * 5) + 's';
+            allSections.skills.appendChild(dot);
+        }
+
+        function showSection(target) {
+
+            // Update active nav
+            navLinks.forEach(l => l.classList.remove('active'));
+            const activeLink = document.querySelector('a[data-section="' + target + '"]');
+            if (activeLink) activeLink.classList.add('active');
+
+            // Hide all, show target
+            Object.keys(allSections).forEach(key => {
+                const el = allSections[key];
+                if (key === target) {
+                    el.style.display = key === 'home' ? 'flex' : 'block';
+                } else {
+                    el.style.display = 'none';
+                }
+            });
+
+            // Trigger animations
+            if (target === 'skills') {
+                skillCards.forEach(c => c.classList.remove('visible'));
+                setTimeout(() => skillCards.forEach(c => c.classList.add('visible')), 100);
+            }
+
+            if (target === 'education') {
+                eduCards.forEach(c => c.classList.remove('visible'));
+                setTimeout(() => eduCards.forEach(c => c.classList.add('visible')), 100);
+            }
+
+            if (target === 'contact') {
+                contactCards.forEach(c => c.classList.remove('visible'));
+                setTimeout(() => {
+                    contactCards.forEach(c => c.classList.add('visible'));
+                }, 100);
+            }
+        }
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = this.getAttribute('data-section');
+                showSection(target);
+
+                // Close mobile menu on link click
+                document.getElementById('mainNav').classList.remove('active');
+                document.getElementById('menuIcon').classList.remove('open');
+            });
+        });
+
+        function sendContactForm() {
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const message = document.getElementById('contactMessage').value.trim();
+        const errorDiv = document.getElementById('formError');
+
+        // Basic validation
+        if (!name || !email || !message) {
+            errorDiv.textContent = "Please fill in all fields before sending.";
+            errorDiv.style.display = "block";
+            return;
+        }
+
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+            errorDiv.textContent = "Please enter a valid email address.";
+            errorDiv.style.display = "block";
+            return;
+        }
+
+        errorDiv.style.display = "none";
+
+        // Build WhatsApp message
+        const text = encodeURIComponent(
+            `New Portfolio Contact:\n\nName: ${name}\nEmail: ${email}\nMessage: ${message}`
+        );
+
+        // Your WhatsApp number in international format (India in this case)
+        const phoneNumber = "918129241077";
+
+        // Redirect to WhatsApp
+        window.location.href = `https://wa.me/${phoneNumber}?text=${text}`;
+    }
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            const icon = document.getElementById('menuIcon');
+            nav.classList.toggle('active');
+            icon.classList.toggle('open');
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function (e) {
+            const nav = document.getElementById('mainNav');
+            const icon = document.getElementById('menuIcon');
+
+            if (!nav.contains(e.target) && !icon.contains(e.target)) {
+                nav.classList.remove('active');
+                icon.classList.remove('open');
+            }
+        });
+    </script>
+</body>
+</html>
